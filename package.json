@@ -6,8 +6,6 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx watch ex01-mensagem/src/app.ts",
-    "dev": "tsx watch ex02-soma/src/app.ts",
-    "dev": "tsx watch ex03-login/src/app.ts",
     "build": "tsc",
     "start": "node dist/app.ts"
   },
